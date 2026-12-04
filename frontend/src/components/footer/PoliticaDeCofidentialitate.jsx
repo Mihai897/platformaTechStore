@@ -60,17 +60,17 @@ const PoliticaDeCofidentialitate = () => {
             </div>
           </div>
 
-          <p className='font-bold mt-3 text-[38px]'>Politica de Confidentialitate</p>
+          <p className='font-bold mt-3 text-[38px] max-modf2:text-[34px]'>Politica de Confidentialitate</p>
           <p className='text-text_secundar w-[60%] max-modf:w-full'>Protectia datelor tale cu caracter personal este o prioritate fundamentala pentru TechStore. Afla cum colectam, utilizam, protejam si iti garantam drepturile.</p>
 
-          <div className='flex items-center space-x-3 text-[12px] text-text_secundar mt-3'>
-            <div className='flex items-center space-x-3'>
-              <FaRegCalendar/>
+          <div className='flex items-center space-x-3 max-modf2:space-x-1.5 text-[12px] text-text_secundar mt-3'>
+            <div className='flex items-center space-x-3 max-modf2:space-x-1.5'>
+              <FaRegCalendar className='shrink-0'/>
               <p>Ultimul update: 15 ianuarie 2026</p>
             </div>
-            <LuDot/>
-            <div className='flex items-center space-x-3'>
-              <FaRegClock/>
+            <LuDot className='shrink-0'/>
+            <div className='flex items-center space-x-3 max-modf2:space-x-1.5'>
+              <FaRegClock className='shrink-0'/>
               <p>Timp lectura: ~6 min</p>
             </div>
           </div>

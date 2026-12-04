@@ -15,6 +15,7 @@ import Categorie from "../pages/home/Categorie.jsx";
 import Login from "../pages/account/Login.jsx";
 import Register from "../pages/account/Register.jsx";
 import Favorite from "../pages/Cont/Favorite.jsx";
+import CosCumparaturi from "../pages/account/CosCumparaturi.jsx";
 const router = createHashRouter([
   {
     path: "/",
@@ -49,7 +50,10 @@ const router = createHashRouter([
         path:"/favorite",
         element:<Favorite/>
       },
-      ,
+      {
+        path: "/cos-cumparaturi",
+        element: <CosCumparaturi/>
+      },  
       {
         path: "/contact",
         element: <Contact/>

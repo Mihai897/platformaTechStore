@@ -55,7 +55,8 @@ const Categorie = () => {
             categorii_produse.slice(0,6).map(c=>{
               const Icon = iconMap[c.icon];
               return(
-              <li onClick={()=>{navigate(`/categorii-produse/${c.slug}`)}} key={c.id_categorie} className={`border px-3 py-3 rounded-xl ${categorie.id_categorie===c.id_categorie?"text-grad border-grad":"text-text_principal hover:-translate-y-1 border-bordura1"}  hover:border-grad cursor-pointer  transition-all bg-fundal_card duration-300 ease-in-out hover:text-grad`}>
+              <li onClick={()=>{navigate(`/categorii-produse/${c.slug}`);
+              setCheckCategorie(c.id_categorie)}} key={c.id_categorie} className={`border px-3 py-3 rounded-xl ${categorie.id_categorie===c.id_categorie?"text-grad border-grad":"text-text_principal hover:-translate-y-1 border-bordura1"}  hover:border-grad cursor-pointer  transition-all bg-fundal_card duration-300 ease-in-out hover:text-grad`}>
                 <div className='flex justify-center'>
                   <div className='bg-grad/15 px-3 py-3 rounded-xl text-[28px] '>
                     {Icon && <Icon/>}
@@ -86,11 +87,11 @@ const Categorie = () => {
         </ul>
       
 
-        <div className='flex items-center  space-x-3  shrink-0'>
+        <div className='flex items-center flex-wrap  space-x-3  shrink-0'>
           <p className='text-text_secundar'>Ordoneaza:</p>
-          <button className='flex space-x-5 bg-fundal_inp px-3 py-0.5 border border-bordura1 rounded-lg cursor-pointer  items-center '>
-            <p>Cele mai populare</p>
-            <IoIosArrowDown/>
+          <button className='flex space-x-1.5 bg-fundal_inp px-3 py-0.5 border border-bordura1 rounded-lg cursor-pointer  items-center '>
+            <p className='shrink-0'>Cele mai populare</p>
+            <IoIosArrowDown className='shrink-0'/>
           </button>
 
           <div className='flex items-center text-[17px] space-x-1.5'> 

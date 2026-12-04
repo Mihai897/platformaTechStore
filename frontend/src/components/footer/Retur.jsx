@@ -186,7 +186,7 @@ const Retur = () => {
                 <button onClick={()=>{setShowInfoReg(prev=>prev===reg.id?null:reg.id)}} className={`flex ${showInfoReg ===reg.id? "text-grad":"text-text_principal"} cursor-pointer items-center hover:text-grad transition-all duration-300 ease-in-out   space-x-3 justify-between w-full  `}>
                   <p className='text-start  font-bold text-[18px]'>{reg.nume}</p>
                   {
-                    showInfoReg ===reg.id? <IoIosArrowUp className='text-text_secundar'/>: <IoIosArrowDown className='text-text_secundar'/>
+                    showInfoReg ===reg.id? <IoIosArrowUp className='text-text_secundar shrink-0'/>: <IoIosArrowDown className='text-text_secundar shrink-0'/>
                   }
                 </button>
 

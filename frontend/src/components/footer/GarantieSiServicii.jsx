@@ -472,8 +472,8 @@ const GarantieSiServicii = () => {
                   <button onClick={()=>{
                   setSelectIntrebare(i.id===selectIntrebare?null:i.id)
                 }}  className='flex w-full justify-between  cursor-pointer items-center space-x-3'>
-                    <p>{i.intrebare}</p>
-                    {selectIntrebare === i.id?<IoIosArrowUp/>:<IoIosArrowDown/>}
+                    <p className='text-start'>{i.intrebare}</p>
+                    {selectIntrebare === i.id?<IoIosArrowUp className='shrink-0'/>:<IoIosArrowDown className='shrink-0'/>}
                   </button>
                   <div className={`${selectIntrebare===i.id?"max-h-100 opacity-100 mt-3":"max-h-0 mt-0 opacity-0"} transition-all duration-300 ease-in-out   text-[14px] overflow-hidden text-text_secundar`}>
                     <p>{i.raspuns}</p>

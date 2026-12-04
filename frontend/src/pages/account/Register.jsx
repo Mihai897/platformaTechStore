@@ -79,7 +79,7 @@ const Register = () => {
 
 
               <div className='mt-5 bg-linear-to-r to-hovr3/30 from-grad/30 via-hovr3/30 px-3 py-3 rounded-lg border border-bordura1 flex items-center space-x-3'>
-                <GoGift className='text-hovr3'/>
+                <GoGift className='text-hovr3 shrink-0'/>
                 <p className='text-[14px]'><span className='text-hovr3'>Bonsu de bun venit:</span> Creeaza cont acum si primesti un cupon cadou de <span className='font-bold text-text_principal'>50 LEI</span> la prima comanda!</p>
               </div>
 
@@ -266,7 +266,7 @@ const Register = () => {
                   <div className=' py-1 bg-text_secundar/30 '></div>
                   <div className=' py-1 bg-text_secundar/30 '></div>
                 </div>
-                <ul className='grid grid-cols-2 gap-1.5 mt-3 text-text_secundar list-disc ml-3'>
+                <ul className='grid grid-cols-2 gap-1.5 mt-3 max-modf2:grid-cols-1 text-text_secundar list-disc ml-3'>
                   <li>Min. 8 caractere</li>
                   <li>Cel putin o cifra</li>
                   <li>Cel putin o majuscula</li>
@@ -296,7 +296,7 @@ const Register = () => {
               <div className='flex justify-center mt-25'>
                 <button onClick={()=>navigate("/")} className='flex items-center space-x-1.5 text-[14px] cursor-pointer text-text_secundar hover:text-text_principal transition-all duration-300 ease-in-out'>
                   <p>Vrei sa continui fara cont? Apasa aici pentru a continua ca oaspete.</p>
-                  <IoIosArrowForward/>
+                  <IoIosArrowForward className='shrink-0'/>
                 </button>
               </div>
     

@@ -18,7 +18,7 @@ const ExploraCategorii = () => {
   }
   return (
     <div className='max-w-screen-2xl mx-auto px-14 max-modf1:px-10  max-modf2:px-6'>
-      <div className='flex space-x-3 items-center justify-between'>
+      <div className='modf2:flex modf2:space-x-3 modf2:items-center modf2:justify-between'>
         <div >
           <p className='text-[12.5px] text-grad'>EXPLOREAZA HARDWARE</p>
           <p className='text-[27px] font-bold'>Categorii Principale</p>

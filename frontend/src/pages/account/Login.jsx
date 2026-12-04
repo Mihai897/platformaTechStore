@@ -112,7 +112,7 @@ const Login = () => {
           <div className='flex justify-center mt-25'>
             <button onClick={()=>navigate("/")} className='flex items-center space-x-1.5 text-[14px] cursor-pointer text-text_secundar hover:text-text_principal transition-all duration-300 ease-in-out'>
               <p>Vrei sa continui fara cont? Apasa aici pentru a continua ca oaspete.</p>
-              <IoIosArrowForward/>
+              <IoIosArrowForward className='shrink-0'/>
             </button>
           </div>
 

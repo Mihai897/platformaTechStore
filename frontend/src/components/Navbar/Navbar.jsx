@@ -83,11 +83,11 @@ const Navbar = () => {
               </div>)}
             </div>
 
-            <div className='flex items-center bg-grad px-2 py-1 rounded-lg font-medium cursor-pointer hover:bg-butoane transition-all duration-300 ease-in-out select-none'>
+            <button onClick={()=>navigate("/cos-cumparaturi")} className='flex items-center bg-grad px-2 py-1 rounded-lg font-medium cursor-pointer hover:bg-butoane transition-all duration-300 ease-in-out select-none'>
               <BsHandbag/>
               <p className='text-[14px] ml-2 max-modf2:hidden '>Cos</p>
               <p className='ml-2 text-[14px] max-modf2:hidden bg-fundal_card px-1.5 rounded-full text-grad'>0</p>
-            </div>
+            </button>
 
             <button onClick={()=>{
               setShowNav(!showNav)

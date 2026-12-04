@@ -193,7 +193,7 @@ const TermeniSiConditii = () => {
             </div>
             <p className='mt-3 text-[14px] text-text_secundar'>Livrarea se efectueaza pe intreg teritoriul Romaniei prin intermediul companiilor de curierat rapid partenere (FAN Courier, SameDay, Easybox).</p>
 
-            <div className='text-[14px] grid grid-cols-2 gap-3 mt-3'>
+            <div className='text-[14px] grid grid-cols-2 max-modf2:grid-cols-1 gap-3 mt-3'>
               <div className='border px-3 py-3 rounded-xl border-bordura1 bg-fundal_inp'>
                 
                 <div className='flex items-center space-x-1.5'>
@@ -273,7 +273,7 @@ const TermeniSiConditii = () => {
             <p className='mt-3 text-[14px] text-text_secundar'>Eventualele litigii aparute intre Vanzător si Cumparator se vor rezolva pe cale amiabila. In cazul in care rezolvarea amiabila nu este posibila, partile se pot adresa instantelor judecătoresti competente din Romania.</p>
             <p className=' mt-3 text-[14px] font-bold'>LEGATURI UTILE PROTECTIA CONSUMATORULUI:</p>
 
-            <div className='grid grid-cols-2 gap-3 mt-3 text-[14px]'>
+            <div className='grid grid-cols-2 max-modf2:grid-cols-1 gap-3 mt-3 text-[14px]'>
 
               <div className='border border-bordura1 px-3 py-3 rounded-xl flex items-center space-x-3'>
                 <div className='bg-blue-600/15 px-3 py-3 rounded-xl text-[19px] text-blue-400'>

@@ -14,15 +14,15 @@ const Swipe = () => {
             <div className='flex'>
               <p className='text-[14px] text-grad border px-3 rounded-xl border-bordura1 bg-grad/30'>PRE-ORDER EXCLUSIV</p>
             </div>
-            <div className='font-bold py-2 text-[50px] max-modf:text-[43px]'>
+            <div className='font-bold py-2 text-[50px] max-modf2:text-[36px] max-modf:text-[43px]'>
               <p>Apex Studio Laptop Pro</p>
             </div>
 
             <div className='flex items-center space-x-3'>
               <p className='text-[25px] font-medium text-grad'>7.499 LEI</p>
-              <button className='flex select-none space-x-1.5 items-center bg-grad px-3 py-2.5 transition-all duration-300 ease-in-out rounded-xl hover:bg-butoane cursor-pointer border border-bordura'>
+              <button className='flex select-none modf2:space-x-1.5 items-center bg-grad px-3 py-2.5 transition-all duration-300 ease-in-out rounded-xl hover:bg-butoane cursor-pointer border border-bordura'>
                 <IoBagHandleOutline className='text-[21px]'/>
-                <p>Adauga in Cos</p>
+                <p className='max-modf2:hidden'>Adauga in Cos</p>
               </button>
               <button className='cursor-pointer border border-bordura1 px-3 hover:bg-text_secundar/30 py-2.5 rounded-lg bg-fundal_card transition-all duration-300'>
                 <IoEyeOutline className='text-[20px]'/>

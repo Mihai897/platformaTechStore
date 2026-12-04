@@ -66,7 +66,7 @@ const CentruAjutor = () => {
         <p className='text-[22px] font-bold'>Categorii de Asistenta</p>
         <p className='text-[15px] text-text_secundar'>Alege un domeniu pentru a accesa ghidurile dedicate.</p>
 
-        <ul className='grid grid-cols-3 gap-3 mt-6'>
+        <ul className='grid grid-cols-3 max-modf4:grid-cols-2 max-modf2:grid-cols-1 gap-3 mt-6'>
           {
             articole.map((a)=>{
               const Icon = iconMap[a.icon]
@@ -147,16 +147,16 @@ const CentruAjutor = () => {
         <ul className='mt-5 space-y-3'>
           {
             intrebari_frecvente.map(int=>(
-              <li onClick={()=>{setShowAnswer(prev=>prev===int.id ? null : int.id)}} className='border px-3 py-3 rounded-xl border-bordura1 overflow-hidden cursor-pointer  bg-fundal_card'>
-                <div className='flex space-x-3 items-center justify-between'>
+              <li  className='border px-3 py-3 rounded-xl border-bordura1 overflow-hidden   bg-fundal_card'>
+                <button onClick={()=>{setShowAnswer(prev=>prev===int.id ? null : int.id)}} className={`flex w-full cursor-pointer space-x-3 items-center justify-between hover:text-grad ${showAnswer===int.id?"text-grad":"text-text_principal"} transition-all duration-300 ease-in-out`}>
                   <div className='flex space-x-3 items-center '>
-                    <CiSearch className='text-grad'/>
-                    <p>{int.intrebare}</p>
+                    <CiSearch className='text-grad shrink-0'/>
+                    <p className='text-start'>{int.intrebare}</p>
                   </div>
                   {
-                    showAnswer === int.id ? <IoIosArrowUp/>: <IoIosArrowDown/>
+                    showAnswer === int.id ? <IoIosArrowUp className='shrink-0'/>: <IoIosArrowDown className='shrink-0'/>
                   }
-                </div>
+                </button>
 
                 <div className={` ${showAnswer === int.id?"max-h-100 opacity-100 mt-3 py-3":"py-0 max-h-0 opacity-0 mt-0"} border-t border-t-bordura  transition-all duration-300 ease-in-out text-text_secundar text-[14px] overflow-y-auto scrollbar-thin`}>
                   <p>{int.raspuns}</p>
