@@ -125,8 +125,8 @@ const CosCumparaturi = () => {
               <p>Continua spre Plata</p>
               <FaArrowRight/>
             </button>)}
-            {isPlata && (<button onClick={()=>{navigate("/")}} className='w-full flex space-x-3 justify-center bg-linear-to-r via-grad to-grad from-hovr3/80 border-bordura1 cursor-pointer items-center  px-3 py-3 rounded-xl border'>
-              <p>Plateste Acum</p>
+            {isPlata && (<button onClick={()=>{navigate("/comanda-plasata")}} className='w-full flex space-x-3 justify-center bg-linear-to-r via-grad to-grad from-hovr3/80 border-bordura1 cursor-pointer items-center  px-3 py-3 rounded-xl border'>
+              <p>Plaseaza comanda</p>
               <FaArrowRight/>
             </button>)}
           </div>

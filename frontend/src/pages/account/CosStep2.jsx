@@ -259,7 +259,7 @@ const easybox = [
                   <FiTruck className='shrink-0 text-[19px]'/>
                 </div>
                 <div>
-                  <p className='text-[15px] font-bold'>Curier Rapid (Fan Courier /DPD) <span className='text-[11px] font-normal text-hovr3 bg-grad/15 px-3 py-0.5 rounded-full border border-bordura1'>Cel mai popular</span></p>
+                  <p className='text-[15px] font-bold'>Livrare La Domiciliu (Fan Courier /DPD) <span className='text-[11px] font-normal text-hovr3 bg-grad/15 px-3 py-0.5 rounded-full border border-bordura1'>Cel mai popular</span></p>
                   <p className='text-[13px] text-text_secundar'>Livrare la adresa in 24-48 ore lucratoare</p>
                 </div>
               </div>

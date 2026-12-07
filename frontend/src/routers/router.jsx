@@ -16,6 +16,9 @@ import Login from "../pages/account/Login.jsx";
 import Register from "../pages/account/Register.jsx";
 import Favorite from "../pages/Cont/Favorite.jsx";
 import CosCumparaturi from "../pages/account/CosCumparaturi.jsx";
+import ComandaPlasata from "../pages/account/ComandaPlasata.jsx";
+import ComenzileMele from "../pages/account/ComenzileMele.jsx";
+import Comanda from "../pages/account/Comanda.jsx";
 const router = createHashRouter([
   {
     path: "/",
@@ -53,7 +56,19 @@ const router = createHashRouter([
       {
         path: "/cos-cumparaturi",
         element: <CosCumparaturi/>
-      },  
+      },
+      {
+        path: "/comenzile-mele",
+        element: <ComenzileMele/>
+      },
+      {
+        path: "/comenzile-mele/:numeComanda",
+        element: <Comanda/>
+      },
+      {
+        path: '/comanda-plasata',
+        element: <ComandaPlasata/>
+      }, 
       {
         path: "/contact",
         element: <Contact/>

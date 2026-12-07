@@ -67,8 +67,8 @@ const CosStep3 = () => {
               </div>
             </div>
 
-            <div>
-              <p className='text-[12px] text-text_secundar'>+5 LEI taxa procesare</p>
+            <div className='shrink-0'>
+              <p className='text-[12px] text-text_secundar shrink-0'>+5 LEI taxa procesare</p>
             </div>
 
           </div>
