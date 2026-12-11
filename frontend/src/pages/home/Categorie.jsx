@@ -266,7 +266,7 @@ const Categorie = () => {
               produse.map((p)=>{
     
                 return (
-                  showDisplayProduct==='grila' &&(<li key={p.id} className={`bg-fundal_card px-4 py-3 transition-all duration-300 ease-in-out rounded-xl border hover:border-hovr3 hover:scale-102 ${(p.categorie_id===checkCategorie && p.subgategorie_id===checkSubCategorie) || (p.categorie_id===checkCategorie && "toate"===checkSubCategorie)?"block":"hidden"} border-bordura `}
+                  showDisplayProduct==='grila' &&(<li key={p.id} onClick={()=>navigate("/pagina-produs")} className={`bg-fundal_card px-4 py-3 transition-all duration-300 ease-in-out rounded-xl border hover:border-hovr3 hover:scale-102 ${(p.categorie_id===checkCategorie && p.subgategorie_id===checkSubCategorie) || (p.categorie_id===checkCategorie && "toate"===checkSubCategorie)?"block":"hidden"} border-bordura `}
                   onMouseEnter={()=>setHoverProdus(p.id)}
                   onMouseLeave={()=>setHoverProdus(null)}
                   >
@@ -303,7 +303,7 @@ const Categorie = () => {
                     </div>
                   </li>)
                   ||
-                  showDisplayProduct==='lista' &&(<li key={p.id} className={`bg-fundal_card px-3 py-3 transition-all space-x-3 duration-300 ease-in-out rounded-xl flex border hover:border-hovr3 hover:scale-102 border-bordura ${(p.categorie_id===checkCategorie && p.subgategorie_id===checkSubCategorie) || (p.categorie_id===checkCategorie && "toate"===checkSubCategorie)?"block":"hidden"}`}
+                  showDisplayProduct==='lista' &&(<li onClick={()=>navigate("/pagina-produs")} key={p.id} className={`bg-fundal_card px-3 py-3 transition-all space-x-3 duration-300 ease-in-out rounded-xl flex border hover:border-hovr3 hover:scale-102 border-bordura ${(p.categorie_id===checkCategorie && p.subgategorie_id===checkSubCategorie) || (p.categorie_id===checkCategorie && "toate"===checkSubCategorie)?"block":"hidden"}`}
                   onMouseEnter={()=>setHoverProdus(p.id)}
                   onMouseLeave={()=>setHoverProdus(null)}
                   >

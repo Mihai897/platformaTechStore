@@ -19,13 +19,62 @@ import CosCumparaturi from "../pages/account/CosCumparaturi.jsx";
 import ComandaPlasata from "../pages/account/ComandaPlasata.jsx";
 import ComenzileMele from "../pages/account/ComenzileMele.jsx";
 import Comanda from "../pages/account/Comanda.jsx";
+import PaginaProduss from "../pages/home/PaginaProdus/PaginaProduss.jsx";
+import Admin from "../pages/admin/Admin.jsx";
+import AdminTablouDeComanda from "../pages/admin/AdminTablouDeComanda.jsx";
+import AdminCatalog from "../pages/admin/AdminCatalog.jsx";
+import AdminComenzi from "../pages/admin/AdminComenzi.jsx";
+import AdminUtilizatori from "../pages/admin/AdminUtilizatori.jsx";
+import AdminRecenzii from "../pages/admin/AdminRecenzii.jsx";
+import AdminPromotii from "../pages/admin/AdminPromotii.jsx";
+import AdminAnalitica from "../pages/admin/AdminAnalitica.jsx";
+import AdminSetari from "../pages/admin/AdminSetari.jsx";
 const router = createHashRouter([
+  {
+    path: "/admin",
+    element: <Admin />,
+    children: [
+      {
+        index: true,
+        element: <AdminTablouDeComanda/>
+      },
+      {
+        path: "/admin/catalog-produse",
+        element: <AdminCatalog/>
+      },
+      {
+        path: "/admin/comenzi",
+        element: <AdminComenzi/>
+      },
+      {
+        path: "/admin/utilizatori",
+        element: <AdminUtilizatori/>
+      },
+      {
+        path: "/admin/recenzii",
+        element: <AdminRecenzii/>
+      },
+      {
+        path: "/admin/promotii",
+        element: <AdminPromotii/>
+      },
+      {
+        path: "/admin/analitica",
+        element: <AdminAnalitica/>
+      },
+      {
+        path: "/admin/setari",
+        element: <AdminSetari/>
+      }
+    ]
+    
+  },
   {
     path: "/",
     element: <App/>,
     children:[
       {
-        path:"/",
+        index: true,
         element: <Home/>
       },
       {
@@ -36,6 +85,10 @@ const router = createHashRouter([
         path: "/categorii-produse/:slug",
         element: <Categorie/>
         
+      },
+      {
+        path: "/pagina-produs",
+        element: <PaginaProduss/>
       },
       {
         path: "/recomandate",
@@ -99,6 +152,7 @@ const router = createHashRouter([
       }
     ]
   },
+  
   {
     path: "/login",
     element: <Login/>
