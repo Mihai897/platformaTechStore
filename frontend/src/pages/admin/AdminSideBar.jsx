@@ -31,9 +31,10 @@ const AdminSideBar = ({showSideBar,setShowSideBar}) => {
     <div
     onClick={()=>{
       setShowSideBar(false);
+      document.body.classList.remove("overflow-hidden");
     }}
     className={`${showSideBar===true?"max-modf:fixed max-modf:inset-0 max-modf:bg-black/60 max-modf:z-100":""}`}>
-      <div className={`fixed top-0 w-70  bg-fundal_card z-1000  bottom-0 border-r border-r-bordura1 ${showSideBar===false?"max-modf:-translate-x-100":"max-modf:translate-x-0"} transition-all duration-300 ease-in-out`}>
+      <div className={`fixed top-0 w-70  bg-fundal_card z-30  bottom-0 border-r border-r-bordura1 ${showSideBar===false?"max-modf:-translate-x-100":"max-modf:translate-x-0"} transition-all duration-300 ease-in-out`}>
 
         <div className='py-4.75 px-4 flex items-center space-x-3 select-none justify-between'>
           <div className='flex   items-center space-x-3 '>
@@ -49,6 +50,7 @@ const AdminSideBar = ({showSideBar,setShowSideBar}) => {
           <button 
           onClick={()=>{
             setShowSideBar(false);
+            document.body.classList.remove("overflow-hidden");
           }}
           className='text-text_secundar cursor-pointer modf:hidden px-2 py-2 rounded-lg border border-transparent hover:border-bordura1 hover:text-white hover:bg-grad/15 transition-all duration-300 ease-in-out'>
             <IoMdClose className='shrink-0 text-[18px]'/>
